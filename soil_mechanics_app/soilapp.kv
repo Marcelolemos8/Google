@@ -1,0 +1,36 @@
+<MainLayout>:
+    orientation: 'vertical'
+    padding: 10
+    spacing: 10
+
+    GridLayout:
+        cols: 2
+        spacing: 10
+        size_hint_y: None
+        height: self.minimum_height
+
+        Label:
+            text: 'Mass of Water (g):'
+        TextInput:
+            id: mass_of_water_input
+            multiline: False
+            input_filter: 'float'
+
+        Label:
+            text: 'Mass of Solids (g):'
+        TextInput:
+            id: mass_of_solids_input
+            multiline: False
+            input_filter: 'float'
+
+    Button:
+        text: 'Calculate Water Content'
+        size_hint_y: None
+        height: '48dp'
+        on_press: root.calculate()
+
+    Label:
+        id: result_label
+        text: 'Result will be shown here'
+        size_hint_y: None
+        height: '48dp'

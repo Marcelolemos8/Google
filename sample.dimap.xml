@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dimap_Document>
+    <Product_Information>
+        <Product_ID>SPOT5-123456-789</Product_ID>
+        <Product_Description>SPOT 5 Level 1A scene</Product_Description>
+        <Production_Date>2023-10-27T10:30:00Z</Production_Date>
+        <Conditions_Of_Use>Licensed for internal use only.</Conditions_Of_Use>
+    </Product_Information>
+    <Geospatial_Information>
+        <Projection>WGS84</Projection>
+        <Coordinates>
+            <Upper_Left>
+                <Latitude>48.8584</Latitude>
+                <Longitude>2.2945</Longitude>
+            </Upper_Left>
+            <Upper_Right>
+                <Latitude>48.8584</Latitude>
+                <Longitude>2.3522</Longitude>
+            </Upper_Right>
+            <Lower_Left>
+                <Latitude>48.8490</Latitude>
+                <Longitude>2.2945</Longitude>
+            </Lower_Left>
+            <Lower_Right>
+                <Latitude>48.8490</Latitude>
+                <Longitude>2.3522</Longitude>
+            </Lower_Right>
+        </Coordinates>
+    </Geospatial_Information>
+    <Raster_Data>
+        <Image_File>image_data.tif</Image_File>
+        <Format>GeoTIFF</Format>
+        <Bands>
+            <Band>
+                <Name>Panchromatic</Name>
+                <Resolution>2.5m</Resolution>
+            </Band>
+        </Bands>
+    </Raster_Data>
+</Dimap_Document>
